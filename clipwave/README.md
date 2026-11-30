@@ -46,9 +46,7 @@ reordering, transitions and captions.
 
 For CI or server agents with no browser, create a key at
 [clipwave.io/dashboard/api-keys](https://clipwave.io/dashboard/api-keys) and send
-`Authorization: Bearer cw_live_…`. There is also a stdio package,
-[`@clipwave/mcp`](https://www.npmjs.com/package/@clipwave/mcp), for clients that
-cannot reach a remote server.
+`Authorization: Bearer cw_live_…`.
 
 ## Also works with
 
