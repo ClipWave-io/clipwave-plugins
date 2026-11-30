@@ -28,6 +28,12 @@ in Claude:
 | [AI Video & Image Generator by Clipwave](video-image-maker) | AI images and videos from a text prompt | `/plugin install clipwave-video-image-maker@clipwave` |
 | [AI UGC Video Ads Maker](ugc-video-ads) | Short UGC-style video ads from a product brief | `/plugin install ugc-video-ads@clipwave` |
 
+## Workflow plugins
+
+| Plugin | What it does | Install |
+|---|---|---|
+| [Faceless Shorts Maker](faceless-shorts) | Topic to script, scenes, captions and a vertical MP4 | `/plugin install faceless-shorts@clipwave` |
+
 ## What you get
 
 | | |
@@ -58,9 +64,7 @@ reordering, transitions and captions.
 
 For CI or server agents with no browser, create a key at
 [clipwave.io/dashboard/api-keys](https://clipwave.io/dashboard/api-keys) and send
-`Authorization: Bearer cw_live_…`. There is also a stdio package,
-[`@clipwave/mcp`](https://www.npmjs.com/package/@clipwave/mcp), for clients that
-cannot reach a remote server.
+`Authorization: Bearer cw_live_…`.
 
 ## Also works with
 

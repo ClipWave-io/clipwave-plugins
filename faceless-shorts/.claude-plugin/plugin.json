@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "faceless-shorts",
+  "displayName": "Faceless Shorts Maker: Script to Captioned Vertical Video",
+  "version": "1.0.0",
+  "description": "Faceless shorts workflow: turn a topic into a hook-first script and shot list, generate the scenes, cut them on a timeline with burned-in captions and export a vertical MP4 from your ManyMotions account.",
+  "author": {
+    "name": "Piotr"
+  },
+  "homepage": "https://manymotions.com/mcp",
+  "repository": "https://github.com/ClipWave-io/clipwave-plugins",
+  "license": "MIT",
+  "keywords": ["faceless-channel", "youtube-shorts", "tiktok", "reels", "short-script", "captions", "timeline", "ai-video", "text-to-video", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://manymotions.com/privacy",
+  "termsOfServiceUrl": "https://manymotions.com/terms",
+  "supportUrl": "https://manymotions.com/support",
+  "documentationUrl": "https://manymotions.com/mcp"
+}

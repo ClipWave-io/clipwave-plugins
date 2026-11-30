@@ -144,6 +144,15 @@
       "keywords": ["church", "church-video", "faith", "event-invitation", "worship", "community-event", "christmas", "easter", "invitation-video", "ai-video", "mcp"],
       "homepage": "https://manymotions.com/mcp#church-event-video",
       "license": "MIT"
+    },
+    {
+      "name": "faceless-shorts",
+      "source": "./faceless-shorts",
+      "description": "Faceless shorts workflow: turn a topic into a hook-first script and shot list, generate the scenes, cut them on a timeline with burned-in captions and export a vertical MP4 from your ManyMotions account.",
+      "category": "media",
+      "keywords": ["faceless-channel", "youtube-shorts", "tiktok", "reels", "short-script", "captions", "timeline", "ai-video", "text-to-video", "mcp"],
+      "homepage": "https://manymotions.com/mcp",
+      "license": "MIT"
     }
   ]
 }
